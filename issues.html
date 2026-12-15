@@ -15,6 +15,9 @@
     nav a[aria-current="page"] { border-bottom-color: #171717; font-weight: 700; }
     main { max-width: 1120px; margin: 64px auto; padding: 0 24px; }
     h1 { margin: 0 0 12px; font-size: clamp(2.5rem, 8vw, 5.5rem); line-height: .95; letter-spacing: 0; text-transform: capitalize; }
+    .issue-link { display: inline-block; margin-top: 36px; color: #171717; font-size: 1.55rem; text-decoration: underline; text-underline-offset: 5px; }
+    .issue-link:hover, .issue-link:focus-visible { color: #8a3c2b; outline: none; }
+    .issue-description { margin: 14px 0 0; color: #666; }
     @media (max-width: 560px) { nav { width: calc(100% - 24px); margin-top: 12px; } nav ul { display: grid; grid-template-columns: repeat(2,1fr); } nav a { text-align: center; } main { margin-top: 48px; padding: 0 16px; } }
   </style>
 </head>
@@ -27,6 +30,12 @@
       <li><a href="submissions.html">submissions</a></li>
     </ul>
   </nav>
-  <main><h1>Issues</h1></main>
+  <main>
+    <h1>Issues</h1>
+    <a class="issue-link" href="#">Issue I</a>
+    <p class="issue-description">Issue I is forthcoming. Thank you for your patience!</p>
+  </main>
+  
 </body>
+
 </html>
