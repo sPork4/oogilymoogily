@@ -68,16 +68,28 @@
     }
 
     h1 {
-      margin: 0 0 12px;
+      margin: 0 0 28px;
       font-size: clamp(2.5rem, 8vw, 5.5rem);
       line-height: 0.95;
       letter-spacing: 0;
     }
 
-    main p {
+    .home-feature {
+      max-width: 760px;
+    }
+
+    .home-feature p {
       margin: 0;
       color: #666;
+      font-size: 1.12rem;
+      line-height: 1.65;
     }
+
+    .home-feature p + p {
+      margin-top: 24px;
+    }
+
+
 
     @media (max-width: 560px) {
       nav {
@@ -113,7 +125,13 @@
 
   <main id="home">
     <h1>Revered Objects</h1>
-    <p>Revered Objects is a literary magazine focused on publishing unknown and emerging authors</p>
+    <div class="home-feature">
+      <div>
+        <p>Revered Objects is a literary magazine focused on publishing unknown and emerging writers of fiction, prose, and poetry.</p>
+        <p>Issue I is currently forthcoming, and we appreciate your patience.</p>
+        <p>For questions about submissions, please see our submissions section.</p>
+      </div>
+    </div>
   </main>
 </body>
 </html>

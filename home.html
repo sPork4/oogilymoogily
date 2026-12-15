@@ -15,9 +15,10 @@
     nav a:hover, nav a:focus-visible { border-bottom-color: #8a3c2b; color: #8a3c2b; outline: none; }
     nav a[aria-current="page"] { border-bottom-color: #171717; font-weight: 700; }
     main { max-width: 1120px; margin: 64px auto; padding: 0 24px; }
-    h1 { margin: 0 0 12px; font-size: clamp(2.5rem, 8vw, 5.5rem); line-height: .95; letter-spacing: 0; text-transform: capitalize; }
-    main p { margin: 0; color: #666; }
-    main p + p { margin-top: 24px; }
+    h1 { margin: 0 0 28px; font-size: clamp(2.5rem, 8vw, 5.5rem); line-height: .95; letter-spacing: 0; text-transform: capitalize; }
+    .home-feature { max-width: 760px; }
+    .home-feature p { margin: 0; color: #666; font-size: 1.12rem; line-height: 1.65; }
+    .home-feature p + p { margin-top: 24px; }
     @media (max-width: 560px) { nav { width: calc(100% - 24px); margin-top: 12px; } nav ul { display: grid; grid-template-columns: repeat(2,1fr); } nav a { text-align: center; } main { margin-top: 48px; padding: 0 16px; } }
   </style>
 </head>
@@ -32,8 +33,13 @@
   </nav>
   <main>
     <h1>Home</h1>
-    <p>Revered Objects is a literary magazine focused on publishing unknown and emerging writers of fiction, prose, and poetry. Issue I is currently forthcoming, and we appreciate your patience.</p>
-    <p>For questions about submissions, please see our submissions section.</p>
+    <div class="home-feature">
+      <div>
+        <p>Revered Objects is a literary magazine focused on publishing unknown and emerging writers of fiction, prose, and poetry.</p>
+        <p>Issue I is currently forthcoming, and we appreciate your patience.</p>
+        <p>For questions about submissions, please see our submissions section.</p>
+      </div>
+    </div>
   </main>
 </body>
 </html>
